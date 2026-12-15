@@ -144,7 +144,7 @@ endmodule
 
 ### Simulation Waveforms
 
-<img width="1600" height="999" alt="WhatsApp Image 2026-12-03 at 12 28 17 PM" src="https://github.com/user-attachments/assets/da52150b-4e7b-4af0-b3f8-7177b43f4d9a" />
+<img width="1917" height="1022" alt="EXP10 - Output Waveform" src="https://github.com/user-attachments/assets/d5b134fd-f658-4c4d-ad2f-219f47517e5e" />
 
 
 
